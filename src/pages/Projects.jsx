@@ -22,7 +22,7 @@ const Projects = () => {
             tags: [TagEnum.LATEX],
         },
         {
-            image: "/website-v1.png",
+            image: "/images/website-v1.png",
             title: "Personal Website V1",
             description: "An old website.",
             dateEnded: "2024-12-01",
