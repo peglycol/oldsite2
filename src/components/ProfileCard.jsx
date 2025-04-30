@@ -41,17 +41,15 @@ const ProfileCard = () => {
             <img src="https://placehold.co/500x500" className="w-full object-cover"></img>
         </div>
 
-        <h1 className="text-center text-4xl">Your Name</h1>
-
         <div className="flex flex-col gap-2">
             <div>
-            <p>PROFESSIONAL INQUIRIES</p>
-            <p>email@example.com</p>
-            <p>email@example.com</p>
+                <p className="font-bold">PROFESSIONAL INQUIRIES</p>
+                <p>email@example.com</p>
+            
             </div>
             <div>
-            <p>OTHER</p>
-            <p>email@example.com</p>
+                <p className="font-bold">OTHER</p>
+                <p>email@example.com</p>
             </div>
         </div>
 
