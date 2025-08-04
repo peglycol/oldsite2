@@ -7,7 +7,7 @@ const experiences = [
     title: "Role Title",
     location: "City, State",
     startDate: "2025-03-13",
-    endDate: "2025-03-13",
+    endDate: "",
     description: "Lorem ipsum dolor sit amet.",
     bulletList: [
       "Developed main website (https://example.com/) by addressing GitHub issues.",
