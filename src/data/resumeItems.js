@@ -8,20 +8,11 @@ const experiences = [
     location: "City, State",
     startDate: "2025-03-13",
     endDate: "2025-03-13",
-    description: "",
-    bulletList: ["item1", "item2"],
-    tags: [TagEnum.LATEX],
-  },
-  {
-    image: "/images/placeholder.png",
-    company: "BruinML",
-    title: "Soammer???",
-    location: "City, State",
-    startDate: "2025-03-13",
-    endDate: "2025-03-13",
-    description: "A glorious organization composed of glorious people.",
-    bulletList: ["item1", "item2"],
-    tags: [TagEnum.LATEX],
+    description: "Lorem ipsum dolor sit amet.",
+    bulletList: [
+      "Developed main website (https://example.com/) by addressing GitHub issues.",
+    ],
+    tags: [TagEnum.REACT],
   },
 ];
 
