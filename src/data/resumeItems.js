@@ -1,6 +1,17 @@
-import { CategoryEnum, SortEnum, TagEnum } from "../constants";
+import { TagEnum } from "../constants";
 
 const experiences = [
+  {
+    image: "/images/placeholder.png",
+    company: "Company A",
+    title: "Role Title",
+    location: "Online",
+    startDate: "2025-09-10",
+    endDate: "",
+    description: "",
+    bulletList: [],
+    tags: [TagEnum.LATEX],
+  },
   {
     image: "/images/placeholder.png",
     company: "Company B",
