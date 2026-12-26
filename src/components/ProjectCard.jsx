@@ -5,7 +5,7 @@ const ProjectCard = ({ image, title, description, tags }) => {
       <img
         src={image}
         alt="Project"
-        className="aspect-[2/1] w-full bg-[#0B0B15] object-contain"
+        className="aspect-[2/1] w-full bg-[#0B0B15] object-cover"
       />
 
       {/* Bottom Overlay Bar */}

@@ -3,7 +3,7 @@ import WebsiteV1 from "../components/project_descriptions/WebsiteV1";
 import ExampleProject from "../components/project_descriptions/ExampleProject";
 const projects = [
   {
-    image: `${import.meta.env.BASE_URL}images/website-v1.png`,
+    image: "https://placehold.co/800x450",
     title: "Example Project",
     summary: "Lorem ipsum dolor sit amet.",
     DescriptionComponent: ExampleProject,
@@ -12,7 +12,7 @@ const projects = [
     tags: [],
   },
   {
-    image: `${import.meta.env.BASE_URL}images/website-v1.png`,
+    image: "https://placehold.co/800x450",
     title: "Personal Website V1",
     summary: "An old website.",
     DescriptionComponent: WebsiteV1,
