@@ -2,27 +2,25 @@ import { TagEnum } from "../constants";
 
 const experiences = [
   {
-    image: `${import.meta.env.BASE_URL}images/placeholder.png`,
+    image: "https://placehold.co/200x200",
     company: "Company A",
     title: "Role Title",
-    location: "Online",
-    startDate: "2025-09-10",
+    location: "City, State",
+    startDate: "2000-01-01",
     endDate: "",
-    description: "",
-    bulletList: [],
+    description: "Lorem ipsum dolor sit amet.",
+    bulletList: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit."],
     tags: [TagEnum.LATEX],
   },
   {
-    image: `${import.meta.env.BASE_URL}images/placeholder.png`,
+    image: "https://placehold.co/200x200",
     company: "Company B",
     title: "Role Title",
     location: "City, State",
-    startDate: "2025-03-13",
+    startDate: "2000-01-01",
     endDate: "",
     description: "Lorem ipsum dolor sit amet.",
-    bulletList: [
-      "Developed main website (https://example.com/) by addressing GitHub issues.",
-    ],
+    bulletList: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit."],
     tags: [TagEnum.REACT],
   },
 ];
