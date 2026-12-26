@@ -54,7 +54,7 @@ const Navbar = () => {
           isSolid || isMenuOpen ? "bg-dark-blue" : "bg-transparent"
         } ${isScrolled && !isMenuOpen ? "border-light-blue border-b" : ""}`}
       >
-        <div className="z-50 mx-auto flex max-w-6xl items-center justify-between py-2 text-lg text-white">
+        <div className="z-50 mx-auto flex max-w-6xl items-center justify-between pt-6 pb-2 text-lg text-white">
           <NavLink to="/" className="text-xl">
             peglycol
           </NavLink>
