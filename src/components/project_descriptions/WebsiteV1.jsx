@@ -2,11 +2,11 @@ const WebsiteV1 = () => {
   return (
     <div>
       <a
-        href="https://pegifenu.github.io/old-site"
+        href="https://peglycol.github.io/oldsite1"
         target="_blank"
         rel="noopener noreferrer"
       >
-        https://pegifenu.github.io/old-site
+        https://peglycol.github.io/oldsite1
       </a>
     </div>
   );

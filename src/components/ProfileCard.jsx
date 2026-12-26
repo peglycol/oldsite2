@@ -6,7 +6,7 @@ const ProfileCard = () => {
   const socialLinks = [
     {
       name: "github",
-      url: "https://github.com/pegifenu",
+      url: "https://github.com/peglycol",
       icon: <FaGithub size={30} />,
     },
     {
@@ -16,7 +16,7 @@ const ProfileCard = () => {
     },
     {
       name: "itch",
-      url: "https://pegifenu.itch.io/",
+      url: "https://peglycol.itch.io/",
       icon: <FaItchIo size={30} />,
     },
     {
@@ -43,7 +43,7 @@ const ProfileCard = () => {
       <div className="flex flex-col gap-2">
         <div>
           <p className="font-bold">EMAIL</p>
-          <p>email@example.com</p>
+          <p>peglycol@proton.me</p>
         </div>
       </div>
 

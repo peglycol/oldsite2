@@ -8,16 +8,9 @@ const About = () => {
         <ProfileCard />
 
         <div className="flex flex-col gap-5 text-white">
-          <h1 className="text-4xl">pegifenu</h1>
+          <h1 className="text-4xl">peglycol</h1>
           <p>
-            Hi. I go by my screen name pegifenu on the Internet, but you can
-            call me Peg. I’m an aspiring software engineer currently pursuing a
-            degree in computer science.
-          </p>
-          <p>
-            Outside of computer science, I am interested in mathematics, digital
-            2D/3D art/animation, music performance and production, and
-            reading/writing good stories.
+            Description stuff.
           </p>
         </div>
       </div>

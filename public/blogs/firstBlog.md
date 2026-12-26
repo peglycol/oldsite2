@@ -16,7 +16,6 @@ print("Hello world.")
 
 ---
 
-[link](https://pegifenu.vercel.app/)
 
 - list
 - list

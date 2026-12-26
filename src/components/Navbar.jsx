@@ -56,7 +56,7 @@ const Navbar = () => {
       >
         <div className="z-50 mx-auto flex max-w-6xl items-center justify-between py-2 text-lg text-white">
           <NavLink to="/" className="text-xl">
-            pegifenu
+            peglycol
           </NavLink>
 
           {/* Hamburger Icon (mobile only) */}
