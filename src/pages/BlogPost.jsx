@@ -14,7 +14,7 @@ const BlogPost = () => {
 
   useEffect(() => {
     if (!file) return;
-    fetch(`/blogs/${file}`)
+    fetch(`${import.meta.env.BASE_URL}blogs/${file}`)
       .then((res) => res.text())
       .then((text) => setMarkdown(text));
   }, [file]);

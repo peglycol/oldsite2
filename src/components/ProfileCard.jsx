@@ -32,10 +32,10 @@ const ProfileCard = () => {
   ];
 
   return (
-    <div className="flex w-full flex-col gap-5 overflow-hidden rounded-sm border border-[#3F5475] bg-[#0B0B15] px-10 py-10 text-white">
+    <div className="flex w-full flex-col gap-5 md:w-1/2 overflow-hidden rounded-sm border border-[#3F5475] bg-[#0B0B15] px-10 py-10 text-white">
       <div className="max-w-70 place-self-center overflow-hidden rounded-sm">
         <img
-          src="/images/lilguy.jpg"
+          src={`${import.meta.env.BASE_URL}images/lilguy.jpg`}
           className="w-full object-cover"
         ></img>
       </div>

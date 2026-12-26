@@ -2,7 +2,7 @@ import { TagEnum } from "../constants";
 
 const experiences = [
   {
-    image: "/images/placeholder.png",
+    image: `${import.meta.env.BASE_URL}images/placeholder.png`,
     company: "Company A",
     title: "Role Title",
     location: "Online",
@@ -13,7 +13,7 @@ const experiences = [
     tags: [TagEnum.LATEX],
   },
   {
-    image: "/images/placeholder.png",
+    image: `${import.meta.env.BASE_URL}images/placeholder.png`,
     company: "Company B",
     title: "Role Title",
     location: "City, State",
